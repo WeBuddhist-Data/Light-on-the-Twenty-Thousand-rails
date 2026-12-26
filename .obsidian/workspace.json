@@ -201,8 +201,15 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "15014ceefa497d3c",
   "lastOpenFiles": [
+    "0-INBOX/ཉི་ཁྲི་སྣང་བ་བོད་02/ཉི་ཁྲི་སྣང་བ་བོད་02 TOC Tree.md",
+    "1-SOURCES/Text/ཉི་ཁྲི་སྣང་བ་བོད་02.md",
+    "0-INBOX/ཉི་ཁྲི་སྣང་བ་བོད་02/ཉི་ཁྲི་སྣང་བ་བོད་02 TOC notes.md",
+    "0-INBOX/ཉི་ཁྲི་སྣང་བ་བོད་02/ཉི་ཁྲི་སྣང་བ་བོད་02 TOC notes.md.tmp.9140.62f608a3bc90",
+    "0-INBOX/temp/TOC-nyikhri/tree-lines.tsv",
+    "0-INBOX/ཉི་ཁྲི་སྣང་བ་བོད་02",
+    "0-INBOX/temp/TOC-nyikhri/build.pl",
     "0-INBOX/temp/TOC-nyikhri/view.pl",
     "0-INBOX/temp/TOC-nyikhri/out-C.tsv",
     "0-INBOX/temp/TOC-nyikhri/out-D.tsv",
@@ -210,13 +217,7 @@
     "0-INBOX/temp/TOC-nyikhri/out-B.tsv",
     "0-INBOX/temp/TOC-nyikhri/check.pl",
     "0-INBOX/temp/TOC-nyikhri/brief.md",
-    "0-INBOX/temp/TOC-nyikhri/D-text.txt",
-    "0-INBOX/temp/TOC-nyikhri/C-text.txt",
-    "0-INBOX/temp/TOC-nyikhri/B-text.txt",
-    "0-INBOX/temp/TOC-nyikhri/A-text.txt",
-    "0-INBOX/temp/TOC-nyikhri/split.pl",
     "0-INBOX/temp/TOC-nyikhri/source-snapshot.md",
-    "1-SOURCES/Text/ཉི་ཁྲི་སྣང་བ་བོད་02.md",
     "1-SOURCES/Text/ཉི་ཁྲི་སྣང་བ_བོད_02.md",
     "README.md",
     "gemini-scribe/Prompts/example-expert.md",
@@ -237,7 +238,6 @@
     "4-SYSTEM/Skills/json-to-commentary/SKILL.md",
     "4-SYSTEM/Skills/glossary-select/SKILL.md",
     "4-SYSTEM/Skills/interlinear-gloss/SKILL.md",
-    "4-SYSTEM/Skills/glossary-combine/SKILL.md",
-    "4-SYSTEM/Skills/glossary-extract-raw/SKILL.md"
+    "4-SYSTEM/Skills/glossary-combine/SKILL.md"
   ]
 }
